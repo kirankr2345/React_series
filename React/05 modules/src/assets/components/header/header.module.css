@@ -1,0 +1,10 @@
+.head{
+    background-color: pink;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 10px;
+    
+}
+.card{
+    background-color: yellow;
+}

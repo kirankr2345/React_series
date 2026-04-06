@@ -1,0 +1,8 @@
+body{
+  background-color: black;color: aliceblue;}
+
+input,button {
+  padding: 10px 8px;
+  margin: 10px;
+  font-size: 1rem;
+}
